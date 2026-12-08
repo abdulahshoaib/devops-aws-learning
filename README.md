@@ -1,6 +1,6 @@
 # DevOps + AWS Learning
 
-The daily "DevOps + AWS learning hour" sessions, Days 1–36 (2 November to 7 December 2026), one folder per week.
+The daily "DevOps + AWS learning hour" sessions, Days 1–37 (2 November to 8 December 2026), one folder per week.
 
 ## Goal
 
@@ -21,7 +21,7 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 | [Week 3](week-03/README.md) | 15–21 | CLF-C02 review week: all four Cloud Practitioner domains |
 | [Week 4](week-04/README.md) | 22–28 | SAA-C03 resilient architectures: ELB, Auto Scaling, Route 53, DR, SQS/SNS |
 | [Week 5](week-05/README.md) | 29–35 | Serverless and containers: EventBridge, Lambda, API Gateway, ECS/EKS, Kinesis |
-| [Week 6](week-06/README.md) | 36 | EC2 instance families and EBS storage |
+| [Week 6](week-06/README.md) | 36–37 | EC2 instance families, EBS, EFS/FSx and placement groups |
 
 <details>
 <summary>All days</summary>
@@ -62,12 +62,13 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 - [Day 34: Saturday timed practice (rotation #4: Official Practice Question Set retake)](week-05/day-34-saturday-timed-practice-rotation-4-official-practice-question-set-retake.md) (partial: summary from the progress log)
 - [Day 35: Week 5 review + mini project (serverless order pipeline)](week-05/day-35-week-5-review-mini-project-serverless-order-pipeline.md) (partial: summary from the progress log)
 - [Day 36: EC2 instance families + EBS volume types](week-06/day-36-ec2-instance-families-ebs-volume-types.md) (partial: summary from the progress log)
+- [Day 37: EFS vs FSx + EC2 placement groups](week-06/day-37-efs-vs-fsx-ec2-placement-groups.md)
 
 </details>
 
 ## About the content
 
-- **Days 14–30** are the full sessions as they were delivered, including links, lab steps, cleanup, and check questions with answers.
+- **Days 14–30 and 37 onward** are the full sessions as they were delivered, including links, lab steps, cleanup, and check questions with answers.
 - **Days 1–13** are compiled from the daily progress log: the topics, labs, cleanup steps and official documentation links. The original check questions and answers for these days were not recovered, so they are left out rather than recreated.
 - **Days 31–36** are summaries from the daily progress log. The full session text, including reading links and the check questions with answers, was not recovered.
 
