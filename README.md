@@ -63,6 +63,7 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 - [Day 35: Week 5 review + mini project (serverless order pipeline)](week-05/day-35-week-5-review-mini-project-serverless-order-pipeline.md) (partial: summary from the progress log)
 - [Day 36: EC2 instance families + EBS volume types](week-06/day-36-ec2-instance-families-ebs-volume-types.md) (partial: summary from the progress log)
 - [Day 37: EFS vs FSx + EC2 placement groups](week-06/day-37-efs-vs-fsx-ec2-placement-groups.md)
+- [Day 38: S3 storage classes, lifecycle rules + S3 performance](week-06/day-38-s3-storage-classes-lifecycle-performance.md)
 
 </details>
 
