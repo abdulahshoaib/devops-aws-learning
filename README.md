@@ -65,6 +65,7 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 - [Day 37: EFS vs FSx + EC2 placement groups](week-06/day-37-efs-vs-fsx-ec2-placement-groups.md)
 - [Day 38: S3 storage classes, lifecycle rules + S3 performance](week-06/day-38-s3-storage-classes-lifecycle-performance.md)
 - [Day 39: RDS vs Aurora (Multi-AZ, Read Replicas, Aurora Global Database, RDS Proxy)](week-06/day-39-rds-vs-aurora-multi-az-read-replicas-proxy.md)
+- [Day 40: DynamoDB & ElastiCache (Valkey/Redis OSS vs Memcached)](week-06/day-40-dynamodb-elasticache-caching.md)
 
 </details>
 

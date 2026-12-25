@@ -10,3 +10,4 @@ EC2 instance families, EBS volume types, snapshots, instance store vs EBS vs EFS
 - [Day 37: EFS vs FSx + EC2 placement groups](day-37-efs-vs-fsx-ec2-placement-groups.md)
 - [Day 38: S3 storage classes, lifecycle rules + S3 performance](day-38-s3-storage-classes-lifecycle-performance.md)
 - [Day 39: RDS vs Aurora (Multi-AZ, Read Replicas, Aurora Global Database, RDS Proxy)](day-39-rds-vs-aurora-multi-az-read-replicas-proxy.md)
+- [Day 40: DynamoDB & ElastiCache (Valkey/Redis OSS vs Memcached)](day-40-dynamodb-elasticache-caching.md)
