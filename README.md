@@ -21,7 +21,7 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 | [Week 3](week-03/README.md) | 15–21 | CLF-C02 review week: all four Cloud Practitioner domains |
 | [Week 4](week-04/README.md) | 22–28 | SAA-C03 resilient architectures: ELB, Auto Scaling, Route 53, DR, SQS/SNS |
 | [Week 5](week-05/README.md) | 29–35 | Serverless and containers: EventBridge, Lambda, API Gateway, ECS/EKS, Kinesis |
-| [Week 6](week-06/README.md) | 36–41 | EC2, EBS, EFS/FSx, S3, RDS/Aurora, DynamoDB/ElastiCache & timed practice |
+| [Week 6](week-06/README.md) | 36–42 | EC2, EBS, EFS/FSx, S3, RDS/Aurora, DynamoDB/ElastiCache, timed practice & review |
 
 <details>
 <summary>All days</summary>
@@ -67,6 +67,7 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 - [Day 39: RDS vs Aurora (Multi-AZ, Read Replicas, Aurora Global Database, RDS Proxy)](week-06/day-39-rds-vs-aurora-multi-az-read-replicas-proxy.md)
 - [Day 40: DynamoDB & ElastiCache (Valkey/Redis OSS vs Memcached)](week-06/day-40-dynamodb-elasticache-caching.md)
 - [Day 41: Saturday timed practice (Tutorials Dojo SAA-C03 sampler)](week-06/day-41-timed-practice-tutorials-dojo-sampler.md)
+- [Day 42: Week 6 review + mini project (DynamoDB TTL archive to S3 with lifecycle tiers)](week-06/day-42-week-6-review-mini-project-dynamodb-ttl-archive-s3.md)
 
 </details>
 

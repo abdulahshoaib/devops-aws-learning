@@ -2,7 +2,7 @@
 
 **Focus:** SAA-C03 Domain 3: high-performing compute and storage
 
-EC2 instance families, EBS volume types, snapshots, instance store vs EBS vs EFS; EFS vs FSx and EC2 placement groups; S3 storage classes, lifecycle rules and S3 performance; RDS vs Aurora (Multi-AZ, Read Replicas, Aurora Global Database, RDS Proxy); DynamoDB & ElastiCache; Saturday timed practice.
+EC2 instance families, EBS volume types, snapshots, instance store vs EBS vs EFS; EFS vs FSx and EC2 placement groups; S3 storage classes, lifecycle rules and S3 performance; RDS vs Aurora (Multi-AZ, Read Replicas, Aurora Global Database, RDS Proxy); DynamoDB & ElastiCache; Saturday timed practice; Sunday review + mini project.
 
 ## Days
 
@@ -12,3 +12,4 @@ EC2 instance families, EBS volume types, snapshots, instance store vs EBS vs EFS
 - [Day 39: RDS vs Aurora (Multi-AZ, Read Replicas, Aurora Global Database, RDS Proxy)](day-39-rds-vs-aurora-multi-az-read-replicas-proxy.md)
 - [Day 40: DynamoDB & ElastiCache (Valkey/Redis OSS vs Memcached)](day-40-dynamodb-elasticache-caching.md)
 - [Day 41: Saturday timed practice (Tutorials Dojo SAA-C03 sampler)](day-41-timed-practice-tutorials-dojo-sampler.md)
+- [Day 42: Week 6 review + mini project (DynamoDB TTL archive to S3 with lifecycle tiers)](day-42-week-6-review-mini-project-dynamodb-ttl-archive-s3.md)
