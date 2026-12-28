@@ -22,6 +22,7 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 | [Week 4](week-04/README.md) | 22–28 | SAA-C03 resilient architectures: ELB, Auto Scaling, Route 53, DR, SQS/SNS |
 | [Week 5](week-05/README.md) | 29–35 | Serverless and containers: EventBridge, Lambda, API Gateway, ECS/EKS, Kinesis |
 | [Week 6](week-06/README.md) | 36–42 | EC2, EBS, EFS/FSx, S3, RDS/Aurora, DynamoDB/ElastiCache, timed practice & review |
+| [Week 7](week-07/README.md) | 43–49 | CloudFront & Global Accelerator, Domain 4 cost optimization, timed practice & review |
 
 <details>
 <summary>All days</summary>
@@ -68,6 +69,7 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 - [Day 40: DynamoDB & ElastiCache (Valkey/Redis OSS vs Memcached)](week-06/day-40-dynamodb-elasticache-caching.md)
 - [Day 41: Saturday timed practice (Tutorials Dojo SAA-C03 sampler)](week-06/day-41-timed-practice-tutorials-dojo-sampler.md)
 - [Day 42: Week 6 review + mini project (DynamoDB TTL archive to S3 with lifecycle tiers)](week-06/day-42-week-6-review-mini-project-dynamodb-ttl-archive-s3.md)
+- [Day 43: CloudFront (origins, OAC, caching, signed URLs/cookies) + Global Accelerator](week-07/day-43-cloudfront-oac-signed-urls-global-accelerator.md)
 
 </details>
 
