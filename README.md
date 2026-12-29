@@ -70,6 +70,7 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 - [Day 41: Saturday timed practice (Tutorials Dojo SAA-C03 sampler)](week-06/day-41-timed-practice-tutorials-dojo-sampler.md)
 - [Day 42: Week 6 review + mini project (DynamoDB TTL archive to S3 with lifecycle tiers)](week-06/day-42-week-6-review-mini-project-dynamodb-ttl-archive-s3.md)
 - [Day 43: CloudFront (origins, OAC, caching, signed URLs/cookies) + Global Accelerator](week-07/day-43-cloudfront-oac-signed-urls-global-accelerator.md)
+- [Day 44: EC2 pricing models (On-Demand, Reserved Instances, Savings Plans, Spot, Dedicated, Capacity Reservations)](week-07/day-44-ec2-pricing-models-ri-savings-plans-spot.md)
 
 </details>
 
