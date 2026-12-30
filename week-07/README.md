@@ -8,3 +8,4 @@ CloudFront + Global Accelerator; then EC2 pricing models, Savings Plans, Spot, c
 
 - [Day 43: CloudFront (origins, OAC, caching, signed URLs/cookies) + Global Accelerator](day-43-cloudfront-oac-signed-urls-global-accelerator.md)
 - [Day 44: EC2 pricing models (On-Demand, Reserved Instances, Savings Plans, Spot, Dedicated, Capacity Reservations)](day-44-ec2-pricing-models-ri-savings-plans-spot.md)
+- [Day 45: Cost tools (Cost Explorer, Budgets, Cost Anomaly Detection, Compute Optimizer, Trusted Advisor, cost allocation tags, Data Exports)](day-45-cost-tools-cost-explorer-budgets-anomaly-detection-compute-optimizer.md)

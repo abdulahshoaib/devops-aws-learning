@@ -71,6 +71,7 @@ Prepare for **AWS Certified Cloud Practitioner (CLF-C02)**, using the AWS re/Sta
 - [Day 42: Week 6 review + mini project (DynamoDB TTL archive to S3 with lifecycle tiers)](week-06/day-42-week-6-review-mini-project-dynamodb-ttl-archive-s3.md)
 - [Day 43: CloudFront (origins, OAC, caching, signed URLs/cookies) + Global Accelerator](week-07/day-43-cloudfront-oac-signed-urls-global-accelerator.md)
 - [Day 44: EC2 pricing models (On-Demand, Reserved Instances, Savings Plans, Spot, Dedicated, Capacity Reservations)](week-07/day-44-ec2-pricing-models-ri-savings-plans-spot.md)
+- [Day 45: Cost tools (Cost Explorer, Budgets, Cost Anomaly Detection, Compute Optimizer, Trusted Advisor, cost allocation tags, Data Exports)](week-07/day-45-cost-tools-cost-explorer-budgets-anomaly-detection-compute-optimizer.md)
 
 </details>
 
